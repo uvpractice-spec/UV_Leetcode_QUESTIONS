@@ -91,6 +91,7 @@
 | [0058-length-of-last-word](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0058-length-of-last-word/) | Easy |
 | [0065-valid-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0065-valid-number/) | Hard |
 | [0067-add-binary](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0067-add-binary/) | Easy |
+| [0072-edit-distance](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0091-decode-ways](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0091-decode-ways/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0097-interleaving-string](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0097-interleaving-string/) | Medium |
@@ -269,6 +270,7 @@
 | [0055-jump-game](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0055-jump-game/) | Medium |
 | [0064-minimum-path-sum](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0091-decode-ways](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0091-decode-ways/) | Medium |
 | [0097-interleaving-string](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0097-interleaving-string/) | Medium |
 | [0118-pascals-triangle](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0118-pascals-triangle/) | Easy |

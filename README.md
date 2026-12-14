@@ -363,6 +363,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0020-valid-parentheses/) | Easy |
+| [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0456-132-pattern](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0456-132-pattern/) | Medium |
@@ -484,6 +485,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -574,12 +576,14 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |

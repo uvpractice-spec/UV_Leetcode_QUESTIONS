@@ -58,6 +58,7 @@
 | [0067-add-binary](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0067-add-binary/) | Easy |
 | [0069-sqrtx](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0070-climbing-stairs/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0172-factorial-trailing-zeroes](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0172-factorial-trailing-zeroes/) | Medium |
@@ -273,6 +274,7 @@
 | [0070-climbing-stairs](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0072-edit-distance/) | Medium |
 | [0091-decode-ways](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0091-decode-ways/) | Medium |
+| [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0097-interleaving-string](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0097-interleaving-string/) | Medium |
 | [0118-pascals-triangle](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0119-pascals-triangle-ii/) | Easy |
@@ -577,6 +579,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -584,7 +587,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 <!---LeetCode Topics End-->

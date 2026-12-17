@@ -160,6 +160,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0090-subsets-ii/) | Medium |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0120-triangle/) | Medium |
@@ -429,6 +430,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0053-maximum-subarray](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0053-maximum-subarray/) | Medium |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0169-majority-element](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0169-majority-element/) | Easy |
 | [0190-reverse-bits](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0191-number-of-1-bits/) | Easy |
@@ -582,6 +584,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -591,6 +594,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -598,4 +602,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->

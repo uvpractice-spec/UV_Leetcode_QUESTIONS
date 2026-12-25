@@ -69,6 +69,7 @@
 | [0342-power-of-four](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0477-total-hamming-distance](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0477-total-hamming-distance/) | Medium |
+| [0507-perfect-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0507-perfect-number/) | Easy |
 | [0556-next-greater-element-iii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0556-next-greater-element-iii/) | Medium |
 ## String
 | Problem Name | Difficulty |

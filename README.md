@@ -65,6 +65,7 @@
 | [0202-happy-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0231-power-of-two/) | Easy |
+| [0264-ugly-number-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0371-sum-of-two-integers/) | Medium |
@@ -288,6 +289,7 @@
 | [0131-palindrome-partitioning](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0264-ugly-number-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [0338-counting-bits](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0338-counting-bits/) | Easy |
 | [0377-combination-sum-iv](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0377-combination-sum-iv/) | Medium |
 | [0392-is-subsequence](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0392-is-subsequence/) | Easy |
@@ -340,6 +342,7 @@
 | [0202-happy-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0202-happy-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0217-contains-duplicate/) | Easy |
+| [0264-ugly-number-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0268-missing-number/) | Easy |
 | [0290-word-pattern](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0383-ransom-note/) | Easy |
@@ -382,6 +385,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0264-ugly-number-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/3170-lexicographically-minimum-string-after-removing-stars/) | Medium |
 ## Recursion

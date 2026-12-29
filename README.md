@@ -205,6 +205,7 @@
 | [1340-jump-game-v](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1340-jump-game-v/) | Hard |
 | [1345-jump-game-iv](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1345-jump-game-iv/) | Hard |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+| [1929-concatenation-of-array](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1929-concatenation-of-array/) | Easy |
 | [2321-maximum-score-of-spliced-array](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/2321-maximum-score-of-spliced-array/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -406,6 +407,7 @@
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0043-multiply-strings/) | Medium |
 | [0067-add-binary](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0067-add-binary/) | Easy |
+| [1929-concatenation-of-array](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1929-concatenation-of-array/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |

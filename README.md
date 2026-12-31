@@ -506,6 +506,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0101-symmetric-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0101-symmetric-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0113-path-sum-ii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -515,6 +516,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0101-symmetric-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [1306-jump-game-iii](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1306-jump-game-iii/) | Medium |
 | [1345-jump-game-iv](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/1345-jump-game-iv/) | Hard |
@@ -602,6 +604,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0101-symmetric-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0110-balanced-binary-tree/) | Easy |
@@ -614,6 +617,7 @@
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0101-symmetric-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/uvpractice-spec/UV_Leetcode_QUESTIONS/tree/main/0110-balanced-binary-tree/) | Easy |
